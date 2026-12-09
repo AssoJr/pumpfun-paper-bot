@@ -1,0 +1,1 @@
+{"engines":{"node":">=22.18"},"name":"pumpfun-paper-bot","private":true,"scripts":{"start":"node main.ts","test":"node sim.mjs"},"type":"module","version":"1.0.0"}
